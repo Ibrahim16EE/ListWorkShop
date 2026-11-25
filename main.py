@@ -27,6 +27,17 @@ print(my_interests[-1])
 
 temperatures = data.get_temperatures()
 print(temperatures)
+print("Antal temperaturer:", len(temperatures))
+print("Högsta temperatur:", max(temperatures))
+print("Lägsta temperatur:", min(temperatures))
+mean_temperature = sum(temperatures) / len(temperatures)
+print("Medeltemperatur:", mean_temperature)
+
+print("Temperaturer över medelvärdet:")
+
+for temperature in temperatures:
+    if temperature > mean_temperature: 
+        print(temperature)
 
 cities = data.get_cities()
 print(cities)
@@ -38,3 +49,36 @@ print(len(games))
 
 shopping_list = data.get_shopping_list()
 print(shopping_list)
+
+
+scores = data.get_scores()
+print(scores)
+
+print("Alla poang!")
+
+for score in scores:
+    print(score)
+
+print("Dubbla Poang!")
+
+for score in scores:
+    print(score * 2)
+
+
+print("Poang över 50!")
+
+for score in scores:
+    if score > 50:
+        print(score)
+
+
+print("sortering med sorted():")
+print(sorted(temperatures))
+
+print("Original efter sorted():")
+print(temperatures)
+
+temperatures.sort()
+
+print("Original eller sort():")
+print(temperatures)

@@ -1,13 +1,14 @@
 def get_temperatures():
-    temperatures = [12, 18, 30, 48, 72]
+    temperatures = [12, 18, 30, 48, 72, 15, 25]
     return temperatures
 
 def get_cities():
     cities = ["Gothenburg", "Los Angeles", "Madrid", "London", "Berlin"]
     return cities
 
+
 def get_games():
-    games = ["Fortnite", "Minecraft", "FIFA", "Battlefield", "Roblox"]
+    games = ["Fortnite", "GTA", "FIFA", "Battlefield", "Roblox"]
     return games
 
 
@@ -19,7 +20,20 @@ def get_shopping_list():
     shopping_list.append("Ice cream")
     shopping_list.insert(1, "Butter")
 
+    shopping_list.remove("Bread")
+    shopping_list.pop()
+
     return shopping_list
 
+def get_scores():
+    scores = [35, 72, 48, 24, 67, 21, 42, 90]
+
+    return scores
+
+
+
+
+
+    
     
 
