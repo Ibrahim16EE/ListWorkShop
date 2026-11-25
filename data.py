@@ -40,7 +40,16 @@ def collect_scores():
 
     return scores
 
+def get_events():
+    events = [
+        "Du vinner en fotbollsmatch!",
+        "Du hittar en gammal dator med hemliga filer.",
+        "Du får en ny gamingdator!",
+        "Du upptäcker en hemligplats i ett spel.",
+        "Du får chansen att skapa ett eget datorspel."
+    ]
+    return events
 
-    
+                
     
 

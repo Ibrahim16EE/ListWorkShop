@@ -1,5 +1,6 @@
 import data
 import show
+import random
 
 temperatures = [12, 18, 30, 48, 72]
 
@@ -89,3 +90,17 @@ print("Alla poang:", collected_scores)
 print("Högsta poang:", max(collected_scores))
 print("Lägsta poang:", min(collected_scores))
 print("Genomsnitt", sum(collected_scores) / len (collected_scores))
+
+
+events = data.get_events()
+
+random_event = random.choice(events)
+
+print("Slumpmässing händelse!")
+print(random_event)
+
+print("Flera slumpmässiga händelser:")
+
+for i in range(3):
+    random_event = random.choice(events)
+    print(random_event)
