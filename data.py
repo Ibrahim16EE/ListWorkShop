@@ -31,7 +31,14 @@ def get_scores():
     return scores
 
 
+def collect_scores():
+    scores = []
 
+    for i in range(5):
+        score = int(input("Skriv in en poang!"))
+        scores.append(score)
+
+    return scores
 
 
     

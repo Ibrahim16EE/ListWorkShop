@@ -82,3 +82,9 @@ temperatures.sort()
 
 print("Original eller sort():")
 print(temperatures)
+
+collected_scores = data.collect_scores()
+print("Alla poang:", collected_scores)
+print("Högsta poang:", max(collected_scores))
+print("Lägsta poang:", min(collected_scores))
+print("Genomsnitt", sum(collected_scores) / len (collected_scores))
