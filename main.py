@@ -1,6 +1,5 @@
 import data
-
-
+import show
 
 temperatures = [12, 18, 30, 48, 72]
 
@@ -27,6 +26,8 @@ print(my_interests[-1])
 
 temperatures = data.get_temperatures()
 print(temperatures)
+show.show_temperatures(temperatures)
+show.show_temperature_stats(temperatures)
 print("Antal temperaturer:", len(temperatures))
 print("Högsta temperatur:", max(temperatures))
 print("Lägsta temperatur:", min(temperatures))
@@ -43,7 +44,7 @@ cities = data.get_cities()
 print(cities)
 
 games = data.get_games()
-print(games)
+show.show_games(games)
 print(len(games))
 
 
