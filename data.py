@@ -53,3 +53,17 @@ def get_events():
                 
     
 
+
+def get_rewards():
+    rewards = [
+        "Energisköld",
+        "Medkit",
+        "Rymdmat",
+        "SpecialMynt",
+        "RymdNyckel",
+    ]
+
+    return rewards
+
+
+
