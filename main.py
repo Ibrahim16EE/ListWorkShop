@@ -24,6 +24,13 @@ print(my_interests[0])
 print(my_interests[2])
 print(my_interests[-1])
 
+my_interests[1] = "Technology"
+print(my_interests)
+
+empty_list = []
+print(empty_list)
+print(len(empty_list))
+
 
 temperatures = data.get_temperatures()
 print(temperatures)
