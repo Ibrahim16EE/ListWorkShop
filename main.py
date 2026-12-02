@@ -86,11 +86,11 @@ print("Original eller sort():")
 print(temperatures)
 
 collected_scores = data.collect_scores()
-print("Alla poang:", collected_scores)
-print("Högsta poang:", max(collected_scores))
-print("Lägsta poang:", min(collected_scores))
-print("Genomsnitt", sum(collected_scores) / len (collected_scores))
 
+print("Alla poäng:", collected_scores)
+print("Högsta poäng:", max(collected_scores))
+print("Lägsta poäng:", min(collected_scores))
+print("Genomsnitt:", sum(collected_scores) / len(collected_scores))
 
 events = data.get_events()
 
@@ -104,3 +104,25 @@ print("Flera slumpmässiga händelser:")
 for i in range(3):
     random_event = random.choice(events)
     print(random_event)
+
+
+
+rolls = data.roll_dice()
+
+print("Alla tärningskast:")
+print(rolls)
+
+
+for number in range(1, 7):
+    count = rolls.count(number)
+    print("Sida", number, "kom upp", count , "gånger.")
+
+
+average = sum(rolls) / len(rolls)
+print("Medelvärde av tärningskast:", average)
+
+
+
+
+
+

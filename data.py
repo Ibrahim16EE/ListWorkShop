@@ -1,3 +1,5 @@
+import random
+
 def get_temperatures():
     temperatures = [12, 18, 30, 48, 72, 15, 25]
     return temperatures
@@ -66,4 +68,12 @@ def get_rewards():
     return rewards
 
 
+def roll_dice():
+    rolls = []
+
+    for i in range(100):
+        number = random.randint(1, 6)
+        rolls.append(number)
+
+    return rolls
 
