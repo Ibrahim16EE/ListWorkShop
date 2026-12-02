@@ -1,4 +1,5 @@
 import random
+import numpy as np
 
 def get_temperatures():
     temperatures = [12, 18, 30, 48, 72, 15, 25]
@@ -81,5 +82,24 @@ def roll_dice():
 
 def get_players():
     players = []
-    return players
+    for i in range(5):
+        name = input("Skriv in ett namn på en spelare:").strip()
+        players.append(name)
 
+
+    return players
+                       
+
+
+
+
+
+def get_heights():
+    heights = np.random.uniform(150,200,10000)
+
+    return heights.tolist()
+
+
+def get_ages():
+    ages = np.random.randint(16, 20, 10000)
+    return ages.tolist()
