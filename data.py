@@ -77,3 +77,9 @@ def roll_dice():
 
     return rolls
 
+
+
+def get_players():
+    players = []
+    return players
+

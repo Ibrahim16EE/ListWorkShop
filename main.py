@@ -125,4 +125,21 @@ print("Medelvärde av tärningskast:", average)
 
 
 
+players = data.get_players()
+
+for i in range(5):
+    name = input("Skriv in ett namn på en spelare:").strip()
+    players.append(name)
+
+
+random.shuffle(players)
+
+print("Spelare i slumpmässig ordning:")
+print(players)
+
+
+
+
+
+
 
